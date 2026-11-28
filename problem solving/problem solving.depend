@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795654109 source:/home/habiba/oop/lab1/problem solving/main.cpp
+	<iostream>
+	<cassert>
+	<vector>
+
